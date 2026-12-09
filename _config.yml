@@ -178,7 +178,7 @@ banner:
 #   loop: true              # Video loop
 #   volume: 0               # Video volume (100% is 1.0)
 #   start_at: 0             # Video start time
-  image: "/assets/images/bryanresearch.jpg"            # Image banner source
+  image: "/assets/images/SPOTLight.jpg"            # Image banner source
   opacity: 0.618            # Banner opacity (100% is 1.0)
   background: "#000"  # Banner background (Could be a image)
   height: "100vh"         # Banner default height
