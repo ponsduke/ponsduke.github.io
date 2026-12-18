@@ -20,13 +20,14 @@ sidebar: []
     gap: 20px;
     margin: 1rem 0;
   }
-  .event-row img {
-    width: 50%;
+   .event-row img {
+    width: 70%;
+    height: auto;
     border-radius: 8px;
     object-fit: cover;
   }
   .event-row .event-text {
-    width: 50%;
+    flex: 1;
   }
   @media (max-width: 600px) {
     .event-row { flex-direction: column; }
