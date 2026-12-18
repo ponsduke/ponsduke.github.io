@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Career Spotlight: Dhananjay Huilgol Returns to India as Faculty at NBRC"
-author: Minji Jang
+author: Celine Cammarata
 banner:
   image: "/assets/images/Duke-Dhananjay_Huilgol.jpg"
   opacity: 0.618
