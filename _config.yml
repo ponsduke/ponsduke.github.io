@@ -179,6 +179,8 @@ banner:
 #   volume: 0               # Video volume (100% is 1.0)
 #   start_at: 0             # Video start time
   image: "/assets/images/spotlight.webp"            # Image banner source
+  position: "center center"
+  size: "cover"
   opacity: 0.618            # Banner opacity (100% is 1.0)
   background: "#000"  # Banner background (Could be a image)
   height: "100vh"         # Banner default height
